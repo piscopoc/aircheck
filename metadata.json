@@ -1,0 +1,6 @@
+{
+  "name": "Aircheck",
+  "description": "Automated radio airplay monitoring, music discovery, acquisition pipeline, and Navidrome library verification console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
